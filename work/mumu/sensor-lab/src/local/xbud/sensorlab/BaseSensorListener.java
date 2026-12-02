@@ -1,0 +1,1 @@
+package local.xbud.sensorlab; public interface BaseSensorListener { boolean start(); void stop(); }

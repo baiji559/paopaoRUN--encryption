@@ -1,0 +1,69 @@
+{
+  "coordinate_system_input": "GCJ-02",
+  "left_reference": {
+    "pixel": [
+      300.0,
+      1524.0
+    ],
+    "gcj02": [
+      121.32658012,
+      30.72039867
+    ],
+    "wgs84": {
+      "longitude": 121.32209390310797,
+      "latitude": 30.722619099284053
+    }
+  },
+  "right_reference": {
+    "pixel": [
+      923.0,
+      1327.0
+    ],
+    "gcj02": [
+      121.32735705,
+      30.72060777
+    ],
+    "wgs84": {
+      "longitude": 121.32286906694536,
+      "latitude": 30.722826620729105
+    }
+  },
+  "pixel_to_east_north_matrix": [
+    [
+      0.11877210607664018,
+      -0.0005180436024908021
+    ],
+    [
+      -0.0005180436024908021,
+      -0.11877210607664018
+    ]
+  ],
+  "meters_per_pixel": 0.11877323583642382,
+  "scale_bar_50m_pixels": 416,
+  "scale_bar_disagreement_percent": 1.1806677840953794,
+  "candidate_point_pixels": {
+    "田径场司令台": [
+      302.49149502796524,
+      1418.016149227363
+    ],
+    "田径场锤炼意志": [
+      994.0484283196035,
+      1290.704393765779
+    ],
+    "田径场5号点": [
+      1016.057393529418,
+      1614.0645270573934
+    ],
+    "篮球架": [
+      760.005212164767,
+      2133.0103228042235
+    ],
+    "田径场旗杆处": [
+      517.6398439836387,
+      685.1349808105549
+    ]
+  },
+  "image_y_axis": "down, opposite to north",
+  "candidate_point_pixels_note": "Initial image registration candidates only; exact target coordinates are in separately verified point-proofs.json.",
+  "reference_pins_are_targets": false
+}

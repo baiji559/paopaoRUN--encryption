@@ -1,0 +1,487 @@
+{
+  "version": "1.3.7",
+  "exported_at": "2026-12-02T09:57:37.644985+08:00",
+  "source_matches_installed_backend": true,
+  "includes_codec_tool_and_docs": true,
+  "includes_build_totp_secret_json": true,
+  "private_runtime_state_excluded": true,
+  "signing_private_keys_excluded": true,
+  "binary_dependencies_included": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 244,
+      "sha256": "e1fc964101f83ad4b02f61db73ee39f9368db0a27efca2acb8237f6d7c15f4e3"
+    },
+    {
+      "path": "outputs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4158,
+      "sha256": "b93ee61ba5d3eafaa31b6b3d9a1e7f490735abd8e64ce910b756f7905191b7a2"
+    },
+    {
+      "path": "release/manifest.json",
+      "bytes": 1047,
+      "sha256": "67194c6dae408c040b759e50a94cfc3b54d522e27134a1d4a08dc267b028915f"
+    },
+    {
+      "path": "release/使用说明.txt",
+      "bytes": 4247,
+      "sha256": "b3ddc3d5a37c5ba5075fcf65258e77902683e64e4b717f935e0a583f37d81d6c"
+    },
+    {
+      "path": "release/验证结果.json",
+      "bytes": 1008,
+      "sha256": "fdb05771b8289fcde2a60201a9389dd71b6d7d473cd053e21a22215bdd35c54c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 28,
+      "sha256": "2b549e8ae0fcb5f196bedb04c8b78c4cef8347fcb62cf04b41d462332d866d1f"
+    },
+    {
+      "path": "temp/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "work/android-app/.impeccable/design.json",
+      "bytes": 5255,
+      "sha256": "411a0c53c96a13d49b64f2d639b4d0f005d9e7f2c3bf638993f0c77916afa3a3"
+    },
+    {
+      "path": "work/android-app/assets/campus-catalog.json",
+      "bytes": 2038,
+      "sha256": "56677ffd935e3d72a1bb2ba40cbec2b00a77764aa357a50c702da4795d0fc717"
+    },
+    {
+      "path": "work/android-app/assets/campus-graph.json",
+      "bytes": 10404,
+      "sha256": "f8310b16f26ca8aa6a60b884f67727fe1211834aff3b4bb7180fde3067f128af"
+    },
+    {
+      "path": "work/android-app/assets/campuses/shmcvc-north/catalog.json",
+      "bytes": 1195,
+      "sha256": "24ae2d14d643f76480b2a2f7637edbb6154c5815ca52bbf668a758181598b30f"
+    },
+    {
+      "path": "work/android-app/assets/campuses/shmcvc-north/evidence/point-proofs.json",
+      "bytes": 5534,
+      "sha256": "b7c15231b4a32b3d8d34426b2315b758b34ca45321891fa1d212c060156e3121"
+    },
+    {
+      "path": "work/android-app/assets/campuses/shmcvc-north/evidence/survey.json",
+      "bytes": 1564,
+      "sha256": "4154166462992dfc98f1b6f2d8b92e0e084ba7926eff74641cc9a3a2c2acaaee"
+    },
+    {
+      "path": "work/android-app/assets/campuses/shmcvc-north/graph.json",
+      "bytes": 5896,
+      "sha256": "9efd9505167a0e4dc6fa9f35801a64af5d663c384d18ba7adfcb47d5a59bb228"
+    },
+    {
+      "path": "work/android-app/assets/campuses/shmcvc-north/profile.json",
+      "bytes": 5955,
+      "sha256": "20cc0e0bcc1e4fdfc75b6c4d4acd4ba5e812ce7a75c9c90704850c9bf7882303"
+    },
+    {
+      "path": "work/android-app/assets/campuses.json",
+      "bytes": 553,
+      "sha256": "ebad49b2dc1818c6e0e5fd79168e4d495d172a24bf41b550d060d10968ebcef8"
+    },
+    {
+      "path": "work/android-app/assets/school-profile.json",
+      "bytes": 1762,
+      "sha256": "9367e8f40781ccc12a0209ff84fdeca83d43e3edc7619af47753a9ad0ffbc8f6"
+    },
+    {
+      "path": "work/android-app/auth_core.py",
+      "bytes": 7862,
+      "sha256": "9ce780cd17e3dceb0193923e216168e724c4a98f7c6a34edd51dae3a01378374"
+    },
+    {
+      "path": "work/android-app/AuthCore.cs",
+      "bytes": 17589,
+      "sha256": "3c045dc43f27c82652c8e5aaacb93e66dd465dd3e1b7167b656b53bff71d76b4"
+    },
+    {
+      "path": "work/android-app/bootstrap.py",
+      "bytes": 16250,
+      "sha256": "52fcc1286a5cdb5379d01e54c4987343f777250446e4af628e97291bc70628e9"
+    },
+    {
+      "path": "work/android-app/bridge_server.py",
+      "bytes": 27243,
+      "sha256": "3fce133a816aed93d084774c4b60cb61218246413afdfb00d908bce76b60ef3b"
+    },
+    {
+      "path": "work/android-app/build/AndroidManifest.xml",
+      "bytes": 1097,
+      "sha256": "5df9cab126f2087094c601538cbf139dd9b4e267a26f102edcf332bf7afbe2df"
+    },
+    {
+      "path": "work/android-app/build/res/drawable/icon.xml",
+      "bytes": 520,
+      "sha256": "20e6f048bbbce06323d1c06fe19418787115b2caea58d4d5fb16d52ee5226694"
+    },
+    {
+      "path": "work/android-app/build/res/values/styles.xml",
+      "bytes": 436,
+      "sha256": "ea0ea8dc15cb3e2325db72d778284947a71abd3a2db231512f1ae94e85f652f3"
+    },
+    {
+      "path": "work/android-app/build/res/values-night/styles.xml",
+      "bytes": 306,
+      "sha256": "11fa1e8ebdafb86eedcf448a36cea3129210592d84e9a10b04e5d9d616cd56ae"
+    },
+    {
+      "path": "work/android-app/build/res/xml/network.xml",
+      "bytes": 215,
+      "sha256": "ac38d1a54dba1d4183d4381d0077e898fed5691009836c549318e6b8b70bd66d"
+    },
+    {
+      "path": "work/android-app/build/totp_secret.json",
+      "bytes": 249,
+      "sha256": "2e8fcf35ee73e3445ea12caac8657c56a4f8d9f002bcf18b5b71148f4767b68d"
+    },
+    {
+      "path": "work/android-app/build_app.py",
+      "bytes": 5870,
+      "sha256": "e035d570b42bb204dc76573510a2ec168af4978a08bb070c644c3753945f47ed"
+    },
+    {
+      "path": "work/android-app/build_bundle.py",
+      "bytes": 11996,
+      "sha256": "59202261e3b3f00e9aa0ab791afea72181a563b4f408770f6bfa3c427e2e05e3"
+    },
+    {
+      "path": "work/android-app/build_probe.py",
+      "bytes": 3541,
+      "sha256": "d4cfda7e528fc7ab5c90791a6fbeb8f0fa8773097eacd728e0234b3bd2a6049f"
+    },
+    {
+      "path": "work/android-app/calibrate_north_preparation.py",
+      "bytes": 3954,
+      "sha256": "9b0e83c38a90bfa8e6b2382e803a170ef267f222200d1b54b3c5623e6c13e593"
+    },
+    {
+      "path": "work/android-app/campus_profiles.py",
+      "bytes": 2886,
+      "sha256": "c108d9da50fc2eb5f8d3eba99e208bb1d58426ff7317ae4d4959f1f276544734"
+    },
+    {
+      "path": "work/android-app/checkpoint_calibration.py",
+      "bytes": 11389,
+      "sha256": "2db92918957b6305a36622613cb9b2321febe626dfb2698071d5981a7a5320ab"
+    },
+    {
+      "path": "work/android-app/codec_tool.py",
+      "bytes": 13089,
+      "sha256": "9d39cb2104272dd7ecfdec9527617a128e862faac7dfcd505e07911472fa3c48"
+    },
+    {
+      "path": "work/android-app/DESIGN.md",
+      "bytes": 10316,
+      "sha256": "361622e0fe9d92c95d410dd91ff6eabb8d522102876e632747fedf68092fb546"
+    },
+    {
+      "path": "work/android-app/north_survey.py",
+      "bytes": 1062,
+      "sha256": "1b422a1609d1c5674c999d867a4ba4736b159e8f3b9ca61fd039e57a1a24cb43"
+    },
+    {
+      "path": "work/android-app/ocr_worker.ps1",
+      "bytes": 2610,
+      "sha256": "d36cd47b900562ae0badd820899de7425c029d0e7d99bd89cab4735936bfd7e5"
+    },
+    {
+      "path": "work/android-app/probe/AndroidManifest.xml",
+      "bytes": 415,
+      "sha256": "7ec492ad5d56158594200977e41d9424e86ca6c194e12bb968fdc1f0a5d8b88d"
+    },
+    {
+      "path": "work/android-app/probe/src/local/xbud/mumuprobe/Probe.java",
+      "bytes": 858,
+      "sha256": "5b6aff37e6e4292681eb7fff5738455e8ee36a843f7b9cbcb940b988e26ef37b"
+    },
+    {
+      "path": "work/android-app/PRODUCT.md",
+      "bytes": 1084,
+      "sha256": "72cf457d5dfaa4af97bd634209ef2c8ef073e301d0f05061655bc7e4f21f9f98"
+    },
+    {
+      "path": "work/android-app/RELEASE-v1.3.5.md",
+      "bytes": 2738,
+      "sha256": "31e680e78a2c5cef4d922b116d5db85e34be3dae7a11a7f98cb6170923586008"
+    },
+    {
+      "path": "work/android-app/RELEASE-v1.3.6.md",
+      "bytes": 2059,
+      "sha256": "31a86f0363047f462d307d864badaee10cb995d49ddd023a225fd3f69766b28f"
+    },
+    {
+      "path": "work/android-app/runner_engine.py",
+      "bytes": 28620,
+      "sha256": "5ca5fa0d6ccad51e6df3d0cfb4a713fefe22ef43ce397167c35fd001d500791d"
+    },
+    {
+      "path": "work/android-app/scripts/install-task.ps1",
+      "bytes": 961,
+      "sha256": "aa5cb843159bbff454a17588e7be5a2d0c240a96643a3eb5d97efdfda4935a80"
+    },
+    {
+      "path": "work/android-app/scripts/uninstall.ps1",
+      "bytes": 1394,
+      "sha256": "c6333d4af3acbf4c81b0aed5761fb12f56ffbd30ac1e3f355669f62013b63348"
+    },
+    {
+      "path": "work/android-app/seed_north_profile.py",
+      "bytes": 4279,
+      "sha256": "eaca4f0b69d2b4f0bc542d75a37fe8a10d5183b6ed00c0c8a61d55f442d7ab53"
+    },
+    {
+      "path": "work/android-app/seed_profile.py",
+      "bytes": 2385,
+      "sha256": "b0863bae0a97d383043ef1d80ee42099d7d23a2edb8ef72cd8bee10970ff7b99"
+    },
+    {
+      "path": "work/android-app/Setup.cs",
+      "bytes": 95712,
+      "sha256": "efcca540d4b216aa8427f0a080113e6a49fb87c005451d9459703c97aa387de7"
+    },
+    {
+      "path": "work/android-app/src/local/xbud/runner/Api.java",
+      "bytes": 1280,
+      "sha256": "63921510b66be7e806b02b66047ae1bad0a9667e60c5fcdf5eebdeffedf47a53"
+    },
+    {
+      "path": "work/android-app/src/local/xbud/runner/MainActivity.java",
+      "bytes": 16205,
+      "sha256": "42442a1febc3666be718f30caeaa4eb22bcb9d4d4c5d7c45648439d06d91a9c1"
+    },
+    {
+      "path": "work/android-app/src/local/xbud/runner/RunService.java",
+      "bytes": 2919,
+      "sha256": "5fee191e4c424d67c0ca338d9ba24822c85c9b6ce71d0c1eab8753368512b00d"
+    },
+    {
+      "path": "work/android-app/testdata/north/point2.png",
+      "bytes": 100076,
+      "sha256": "af300fa8ad0be82ff9d07327477361e78fab8446b3aab74a2282f444864393af"
+    },
+    {
+      "path": "work/android-app/testdata/north/point3.png",
+      "bytes": 100605,
+      "sha256": "bb5d06ba4309318dcd0e3b0b2f19e78587a8f3778b218eac4eaed2751ae2d568"
+    },
+    {
+      "path": "work/android-app/testdata/north/point4.png",
+      "bytes": 209876,
+      "sha256": "8c666e4b277add7967988d3c2f02dfd9644b3c124255c31c4b321ab28c61a3ff"
+    },
+    {
+      "path": "work/android-app/testdata/north/point5.png",
+      "bytes": 211921,
+      "sha256": "971cd1482a724df46a4d7c213cd3c7eafb7aa3fbe7cd28c53951b561e035de42"
+    },
+    {
+      "path": "work/android-app/testdata/north/preparation.png",
+      "bytes": 72110,
+      "sha256": "9adaab1780374ab707c6d4267c3f06ea6c47b82066d405a50fa55d1a2aee839a"
+    },
+    {
+      "path": "work/android-app/totp_admin_gen.py",
+      "bytes": 14964,
+      "sha256": "114566348873ace798d56794334e384048885cc3b54a499b15f955bb6ae6d8a9"
+    },
+    {
+      "path": "work/android-app/validate_app.py",
+      "bytes": 58835,
+      "sha256": "c91c10f0d335e1f9c8d7bf757b500c711004cdb26bc6a23c5c530942680011d0"
+    },
+    {
+      "path": "work/android-app/validate_campuses.py",
+      "bytes": 14637,
+      "sha256": "87c6a456c4d2c1aa16b5700ff7067c5a410718ada07dfb26d0b0f59786f9e431"
+    },
+    {
+      "path": "work/android-app/validate_release.py",
+      "bytes": 1935,
+      "sha256": "08cf32636b63369502796acec539dbaa500b46fa5c63644475c868f94d84a36e"
+    },
+    {
+      "path": "work/android-app/validate_ui_transitions.py",
+      "bytes": 1576,
+      "sha256": "5b120b0f742bf3c7201cfce36183b40a8ca1715c1ef90221326a85bb1dd0a4c8"
+    },
+    {
+      "path": "work/android-app/vision_runner.py",
+      "bytes": 14350,
+      "sha256": "b85a8187fcb52326f383d16cac4e1f1a5d8a4e28e09d9cf2b9725009fc88f9dc"
+    },
+    {
+      "path": "work/android-app/XbudAuthProgram.cs",
+      "bytes": 2557,
+      "sha256": "b05e4d3bdb6602b9cfd646d565c74ece280f97cb933195d5bf12c8871555129c"
+    },
+    {
+      "path": "work/android-app/使用说明.txt",
+      "bytes": 3554,
+      "sha256": "48e19dfbe59b89b02f70399353f0f910d47b38955801b6127136e41784066d29"
+    },
+    {
+      "path": "work/mumu/bootstrap_active_camera.py",
+      "bytes": 1216,
+      "sha256": "7c73fc0a7ab56aede1ab1bc53ab95a2e2e365995442a2dcb0244348067f5a0ba"
+    },
+    {
+      "path": "work/mumu/build_sensor_lab.py",
+      "bytes": 7833,
+      "sha256": "7728c14c72684c611027867d6c1e3110edf1d7aa7469456d997c94996aadebda"
+    },
+    {
+      "path": "work/mumu/build_ui_reader.py",
+      "bytes": 7705,
+      "sha256": "a711d3511464d192cf2ceedafe62ebfcb9942e79b476a21a3411031170c85c86"
+    },
+    {
+      "path": "work/mumu/build_visible_roads.py",
+      "bytes": 2895,
+      "sha256": "be1a212bde4fa409ba68bf618d35c1ee4e31c5ced23316dfcb5e973c6a9426d0"
+    },
+    {
+      "path": "work/mumu/calibrate_paused_map.py",
+      "bytes": 1563,
+      "sha256": "7f1360c6d624eea15bf8bcd8c56c6cb195ba2f10aaf23f8333ffc8665617bb22"
+    },
+    {
+      "path": "work/mumu/campus_controller.py",
+      "bytes": 16149,
+      "sha256": "48f15f187b7e94e864845b722bc920e720761e015c159d578f54b48da4e5221e"
+    },
+    {
+      "path": "work/mumu/campus_routes.py",
+      "bytes": 6562,
+      "sha256": "dd6f75b6497931696cbb6d20f172a68429d6c8e19dab391f11dccfb7cbf52ae5"
+    },
+    {
+      "path": "work/mumu/campus_vision.py",
+      "bytes": 10786,
+      "sha256": "d397148224d1e8193d881fac257a2bf7747349f4a1dedce91fe80ab5784cabd9"
+    },
+    {
+      "path": "work/mumu/fetch_public_roads.py",
+      "bytes": 1352,
+      "sha256": "edc4a9c1925c7f6c4f6ecc0885d79eb9ba46e9cdf12ef4601acd44c6b690d916"
+    },
+    {
+      "path": "work/mumu/inspect_screen.py",
+      "bytes": 1502,
+      "sha256": "071e3d45c6f76d4a6cc9b080e6c6c68e0c3f636b53547c8ba8d842ec902a09e6"
+    },
+    {
+      "path": "work/mumu/mumu_bridge.py",
+      "bytes": 13647,
+      "sha256": "1fd9f8d1130fe1a1e49494f09549f2eb2cf1e857b7c861c308a68324979b34c1"
+    },
+    {
+      "path": "work/mumu/MuMu坐标转换.ps1",
+      "bytes": 2900,
+      "sha256": "61f333ec497d28ab68a45a4ef5824b2f2ef815ffe53cd44e33c20edf0634fc05"
+    },
+    {
+      "path": "work/mumu/MuMu定位测试.ps1",
+      "bytes": 7109,
+      "sha256": "96e0c07e4948cd310a99d7f783ea0cfcfb62436abc517a37148f38c74707ecd9"
+    },
+    {
+      "path": "work/mumu/package_controller.py",
+      "bytes": 4460,
+      "sha256": "44565518dce3777363d9379e070986f5daef005434449be0915cfef285b47b44"
+    },
+    {
+      "path": "work/mumu/package_mumu_lab.py",
+      "bytes": 2908,
+      "sha256": "82edafaa1369e5150a00f3b2bde338b94f08d924da72dfd24fea767d04e4c05c"
+    },
+    {
+      "path": "work/mumu/prepare_field_leg.py",
+      "bytes": 1218,
+      "sha256": "680af7622ba6ab388a0f8348356aa565f04c53187ead5c627bf14d52148a8822"
+    },
+    {
+      "path": "work/mumu/run-controller.ps1",
+      "bytes": 1857,
+      "sha256": "8f42f7b19d60a53589282aca427e8482e4cd5b9051c39b92a5866d2431bcf3af"
+    },
+    {
+      "path": "work/mumu/sensor-lab/AndroidManifest.xml",
+      "bytes": 669,
+      "sha256": "30ebb9f4ed22ded353f7eabcd7c1c9dd0857ba19c72007d829ba4fa66d369b41"
+    },
+    {
+      "path": "work/mumu/sensor-lab/src/local/xbud/sensorlab/AccelerometerListener.java",
+      "bytes": 6331,
+      "sha256": "35405668ef9770520b43702c88de2edcc8fe6e0e3149db41dab39356413e7b94"
+    },
+    {
+      "path": "work/mumu/sensor-lab/src/local/xbud/sensorlab/BaseSensorListener.java",
+      "bytes": 99,
+      "sha256": "c5065f62471e55c49a9bb99e989e181bbab12330b13c00ee9c90b374cc34f83b"
+    },
+    {
+      "path": "work/mumu/sensor-lab/src/local/xbud/sensorlab/OnStepListener.java",
+      "bytes": 114,
+      "sha256": "ae7d5977a960d4f798b156efaf38b128d1d2503d8ff8789e64ce1cc62c5d4bb0"
+    },
+    {
+      "path": "work/mumu/sensor-lab/src/local/xbud/sensorlab/SensorLabActivity.java",
+      "bytes": 3442,
+      "sha256": "1bf1438743c6e678059043cdaecb32c61eab3c4f89e579d474896ade6d2dea6d"
+    },
+    {
+      "path": "work/mumu/ui-reader/AndroidManifest.xml",
+      "bytes": 439,
+      "sha256": "145652834698bb157f5ef800092818649993ecd36004b8542bf0245c5af063d3"
+    },
+    {
+      "path": "work/mumu/ui-reader/src/local/xbud/uireader/Reader.java",
+      "bytes": 4933,
+      "sha256": "5dc428154cf4f3f02705d4895d27e3bc412a8ec2ec9bd8b54fda511575fcab8c"
+    },
+    {
+      "path": "work/mumu/validate_controller.py",
+      "bytes": 3538,
+      "sha256": "7835c74cf6880387f3e636264d66d3a9bf67e5a322e8f51b4ca5f5ad71e9da70"
+    },
+    {
+      "path": "work/mumu/免费控制器说明.txt",
+      "bytes": 3869,
+      "sha256": "0070cd2369760996f54a3c035876d74eacce7a30f43ade0fdb03930f156df0d8"
+    },
+    {
+      "path": "work/mumu/定位测试说明.txt",
+      "bytes": 2958,
+      "sha256": "a18e9a7213c74d36853e7f79a7dcb421abc6b03ca75d7808356e1821be8382a6"
+    },
+    {
+      "path": "work/mumu/开始点位控制.cmd",
+      "bytes": 192,
+      "sha256": "c16c7c7ca91c4945fa50968075085f3ca68a3153b5e1a4f3722841eca13c2e3a"
+    },
+    {
+      "path": "work/mumu/预览路线.cmd",
+      "bytes": 193,
+      "sha256": "23fa9241ab417def21e1d724e8cad94918f6dd2ecfc8b48ca5ccfe4bf3d55cfd"
+    },
+    {
+      "path": "加密与解密方法说明.md",
+      "bytes": 9268,
+      "sha256": "e77bf4efa19b17e0c5656e81e214b673f44394103b09d3cc4b974afeac4a6ec6"
+    }
+  ]
+}

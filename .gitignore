@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+*.pk8
+*.pem
+*.key
+*.jks
+*.keystore
+Runner/
+work/android-app/bundle-stage/
+temp/*
+outputs/*
+
+work/android-app/build/totp_secret.json
+work/android-app/build/AuthSecret.cs
+work/android-app/build/payload.zip

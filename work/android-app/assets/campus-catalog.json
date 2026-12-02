@@ -1,0 +1,75 @@
+{
+  "school": "上海工商职业技术学院·嘉定校区",
+  "source": "User supplied official 2026-2027 first-semester plan, attachment 2, PDF page 6, upper Jiading map.",
+  "source_pdf": "C:\\Users\\clont\\Documents\\xwechat_files\\wxid_i6w0smlq7vjt22_b6a8\\temp\\RWTemp\\2026-09\\b7bd94ed988cf2db819472f8926274de\\上海工商职业技术学院2026-2027学年第一学期课外锻炼实施方案(1).pdf",
+  "points": {
+    "操场1": {
+      "group": "field",
+      "coordinates_from_pdf": false
+    },
+    "操场2": {
+      "group": "field",
+      "coordinates_from_pdf": false
+    },
+    "操场3": {
+      "group": "field",
+      "coordinates_from_pdf": false
+    },
+    "操场4": {
+      "group": "field",
+      "coordinates_from_pdf": false
+    },
+    "操场5": {
+      "group": "field",
+      "coordinates_from_pdf": false
+    },
+    "西1号点": {
+      "group": "west",
+      "coordinates_from_pdf": false
+    },
+    "西2号点": {
+      "group": "west",
+      "coordinates_from_pdf": false
+    },
+    "西3号点": {
+      "group": "west",
+      "coordinates_from_pdf": false
+    },
+    "西4号点": {
+      "group": "west",
+      "coordinates_from_pdf": false
+    },
+    "西5号点": {
+      "group": "west",
+      "coordinates_from_pdf": false
+    },
+    "1号点": {
+      "group": "numbered",
+      "coordinates_from_pdf": false
+    },
+    "2号点": {
+      "group": "numbered",
+      "coordinates_from_pdf": false
+    },
+    "3号点": {
+      "group": "numbered",
+      "coordinates_from_pdf": false
+    },
+    "4号点": {
+      "group": "numbered",
+      "coordinates_from_pdf": false
+    },
+    "5号点": {
+      "group": "numbered",
+      "coordinates_from_pdf": false
+    }
+  },
+  "field_order": [
+    "操场1",
+    "操场2",
+    "操场3",
+    "操场4",
+    "操场5"
+  ],
+  "notes": "The schematic supplies names and relative positions, not trustworthy per-point coordinates. Coordinates require original-map calibration."
+}

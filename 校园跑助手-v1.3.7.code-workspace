@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "name": "校园跑助手 v1.3.7（未加密完整源码）",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "files.autoGuessEncoding": false,
+    "editor.tabSize": 4,
+    "python.analysis.extraPaths": [
+      "${workspaceFolder}/work/android-app",
+      "${workspaceFolder}/work/mumu"
+    ],
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/*.pyc": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "default": "shmcvc-north",
+  "campuses": [
+    {
+      "id": "shgs-jiading",
+      "name": "上海工商职业技术学院 · 嘉定校区",
+      "profile": "school-profile.json",
+      "catalog": "campus-catalog.json",
+      "graph": "campus-graph.json"
+    },
+    {
+      "id": "shmcvc-north",
+      "name": "上海现代化工职业学院 · 北校区",
+      "profile": "campuses/shmcvc-north/profile.json",
+      "catalog": "campuses/shmcvc-north/catalog.json",
+      "graph": "campuses/shmcvc-north/graph.json"
+    }
+  ]
+}

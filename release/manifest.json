@@ -1,0 +1,32 @@
+{
+  "version": "1.3.7",
+  "apk": {
+    "path": "E:\\Antigravity\\AgentData\\scratch\\campus-runner-v1.3.1\\outputs\\校园跑助手-v1.3.7.apk",
+    "sha256": "a8a05f68c43630765126790073efd541078a791fa4e959334571da4fbc237595"
+  },
+  "installer": {
+    "path": "E:\\Antigravity\\AgentData\\scratch\\campus-runner-v1.3.1\\outputs\\校园跑助手-一键部署-v1.3.7.exe",
+    "sha256": "b75343625e3aed6469946dc882f5a57b2534a02dbc5afa200e5da7718db3282d",
+    "bytes": 147177472
+  },
+  "bytecode_archive_entries": [
+    "bootstrap.pyc",
+    "bridge_server.pyc",
+    "auth_core.pyc",
+    "runner_engine.pyc",
+    "vision_runner.pyc",
+    "checkpoint_calibration.pyc",
+    "campus_profiles.pyc",
+    "mumu_bridge.pyc",
+    "campus_controller.pyc",
+    "campus_routes.pyc",
+    "campus_vision.pyc",
+    "_auth_secret.pyc"
+  ],
+  "app_plaintext_py_count": 0,
+  "app_unsigned_exe_count": 0,
+  "auth_lease_days": 31,
+  "includes_python_numpy_pillow": true,
+  "mumu_auto_detect": true,
+  "windows_chinese_ocr_required": true
+}
