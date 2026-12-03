@@ -1,0 +1,222 @@
+{
+  "篮球架": {
+    "verified_name": "篮球架",
+    "coordinate": {
+      "longitude": 121.32266217286163,
+      "latitude": 30.72196644683516
+    },
+    "origin": {
+      "longitude": 121.322624,
+      "latitude": 30.722155
+    },
+    "spread_m": 6.358850841553754e-05,
+    "independent_error_m": 0.2343563940863477,
+    "camera": {
+      "pixels_per_meter_matrix": [
+        [
+          6.8704907689645625,
+          0.0
+        ],
+        [
+          -0.04151353938951397,
+          -6.828173131926639
+        ]
+      ],
+      "frame_width": 900,
+      "frame_height": 1600,
+      "method": "same_named_target_displacement_with_independent_fourth_sample"
+    },
+    "source": "Original application preparation map; no exercise started",
+    "verified_from": "original_app_map",
+    "sample_gps": [
+      {
+        "longitude": 121.322365,
+        "latitude": 30.722147
+      },
+      {
+        "longitude": 121.322113,
+        "latitude": 30.722147
+      },
+      {
+        "longitude": 121.322365,
+        "latitude": 30.722363
+      }
+    ]
+  },
+  "田径场旗杆处": {
+    "verified_name": "田径场旗杆处",
+    "coordinate": {
+      "longitude": 121.32237012928019,
+      "latitude": 30.72350617977528
+    },
+    "origin": {
+      "longitude": 121.322235,
+      "latitude": 30.723435
+    },
+    "spread_m": 8.47240038513359e-05,
+    "independent_error_m": 0.27470457041851365,
+    "camera": {
+      "pixels_per_meter_matrix": [
+        [
+          3.7155111046440155,
+          0.0
+        ],
+        [
+          0.0,
+          -3.7055329801918684
+        ]
+      ],
+      "frame_width": 900,
+      "frame_height": 1600,
+      "method": "same_named_target_displacement_with_independent_fourth_sample"
+    },
+    "source": "Original application preparation map; no exercise started",
+    "verified_from": "original_app_map",
+    "sample_gps": [
+      {
+        "longitude": 121.321976,
+        "latitude": 30.723427
+      },
+      {
+        "longitude": 121.321724,
+        "latitude": 30.723427
+      },
+      {
+        "longitude": 121.321976,
+        "latitude": 30.723643
+      }
+    ]
+  },
+  "田径场司令台": {
+    "verified_name": "田径场司令台",
+    "coordinate": {
+      "longitude": 121.32207502362898,
+      "latitude": 30.72272697560976
+    },
+    "origin": {
+      "longitude": 121.320724,
+      "latitude": 30.722364
+    },
+    "spread_m": 0.000343361107617608,
+    "independent_error_m": 0.19061298895679832,
+    "camera": {
+      "pixels_per_meter_matrix": [
+        [
+          3.459358889247992,
+          0.020914427063289134
+        ],
+        [
+          0.0,
+          -3.4299660383794177
+        ]
+      ],
+      "frame_width": 900,
+      "frame_height": 1600,
+      "method": "same_named_target_displacement_with_independent_fourth_sample"
+    },
+    "source": "Original application preparation map; no exercise started",
+    "verified_from": "original_app_map",
+    "sample_gps": [
+      {
+        "longitude": 121.320465,
+        "latitude": 30.722357
+      },
+      {
+        "longitude": 121.320214,
+        "latitude": 30.722357
+      },
+      {
+        "longitude": 121.320465,
+        "latitude": 30.722572
+      }
+    ]
+  },
+  "田径场锤炼意志": {
+    "verified_name": "田径场锤炼意志",
+    "coordinate": {
+      "longitude": 121.32293538719988,
+      "latitude": 30.722864390243902
+    },
+    "origin": {
+      "longitude": 121.321587,
+      "latitude": 30.722498
+    },
+    "spread_m": 0.00034495945157362484,
+    "independent_error_m": 0.29267701938619384,
+    "camera": {
+      "pixels_per_meter_matrix": [
+        [
+          3.466392871270804,
+          -0.041635202024627734
+        ],
+        [
+          0.0,
+          -3.414086566019474
+        ]
+      ],
+      "frame_width": 900,
+      "frame_height": 1600,
+      "method": "same_named_target_displacement_with_independent_fourth_sample"
+    },
+    "source": "Original application preparation map; no exercise started",
+    "verified_from": "original_app_map",
+    "sample_gps": [
+      {
+        "longitude": 121.321327,
+        "latitude": 30.72249
+      },
+      {
+        "longitude": 121.321075,
+        "latitude": 30.72249
+      },
+      {
+        "longitude": 121.321327,
+        "latitude": 30.722706
+      }
+    ]
+  },
+  "田径场5号点": {
+    "verified_name": "田径场5号点",
+    "coordinate": {
+      "longitude": 121.32297499040654,
+      "latitude": 30.722518286585363
+    },
+    "origin": {
+      "longitude": 121.321609,
+      "latitude": 30.722153
+    },
+    "spread_m": 0.0003463204523320205,
+    "independent_error_m": 0.25560326590209187,
+    "camera": {
+      "pixels_per_meter_matrix": [
+        [
+          3.438511816910172,
+          0.0
+        ],
+        [
+          0.0,
+          -3.4299660384360955
+        ]
+      ],
+      "frame_width": 900,
+      "frame_height": 1600,
+      "method": "same_named_target_displacement_with_independent_fourth_sample"
+    },
+    "source": "Original application preparation map; no exercise started",
+    "verified_from": "original_app_map",
+    "sample_gps": [
+      {
+        "longitude": 121.32135,
+        "latitude": 30.722145
+      },
+      {
+        "longitude": 121.321099,
+        "latitude": 30.722145
+      },
+      {
+        "longitude": 121.32135,
+        "latitude": 30.72236
+      }
+    ]
+  }
+}

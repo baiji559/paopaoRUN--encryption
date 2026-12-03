@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "离线回归验证 (validate_release.py)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "work/android-app/validate_release.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "构建 Android APK (build_app.py)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "work/android-app/build_app.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "构建 Windows 一键安装包 (build_bundle.py)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "work/android-app/build_bundle.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

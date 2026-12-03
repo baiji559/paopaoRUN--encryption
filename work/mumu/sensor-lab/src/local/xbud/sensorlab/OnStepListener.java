@@ -1,0 +1,1 @@
+package local.xbud.sensorlab; public interface OnStepListener { void mo2992case(int n); void mo2993try(float v); }

@@ -1,0 +1,56 @@
+{
+  "school": "上海工商职业技术学院·嘉定校区",
+  "package": "run.xbud.android",
+  "version": "2.6.8",
+  "min_km": 1.0,
+  "finish_km": 1.12,
+  "pace_min": 3.0,
+  "pace_max": 10.0,
+  "cadence_min": 40,
+  "cadence_max": 300,
+  "open_hour": 6,
+  "close_hour": 22,
+  "speed_mps": 3.4,
+  "shake_commands_per_minute": 120,
+  "seed_wgs84": {
+    "longitude": 121.17493234006596,
+    "latitude": 31.358094474389986
+  },
+  "checkpoints": {
+    "操场1": {
+      "longitude": 121.17488614040387,
+      "latitude": 31.359456695385777
+    },
+    "操场5": {
+      "longitude": 121.17490171966496,
+      "latitude": 31.35904960658208
+    },
+    "操场4": {
+      "longitude": 121.17535351823646,
+      "latitude": 31.358488196532534
+    },
+    "西5号点": {
+      "longitude": 121.17637240191152,
+      "latitude": 31.358482875110266
+    },
+    "西3号点": {
+      "longitude": 121.17740374899543,
+      "latitude": 31.359547159564375
+    },
+    "西1号点": {
+      "longitude": 121.17540107651315,
+      "latitude": 31.35990411937558
+    }
+  },
+  "evidence": "Five passed markers in qualified-five-checkpoints-screen.png, same map scale and final GPS fix; approximate coordinates checked against earlier independent calibrations.",
+  "additional_checkpoint_evidence": {
+    "西1号点": {
+      "source": "E:\\AndroidLab\\Xiaobudian\\work\\android-app\\bugfix-20261130\\calibration\\result.json",
+      "method": "Paused map calibration from three GPS samples plus independent fourth sample; original position restored.",
+      "spread_m": 0.2897813748191737,
+      "independent_error_m": 0.26493538325234794,
+      "road_gap_m": 0.5036002503134832,
+      "fresh_run_verified": false
+    }
+  }
+}

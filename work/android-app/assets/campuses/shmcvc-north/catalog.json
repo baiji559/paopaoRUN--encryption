@@ -1,0 +1,33 @@
+{
+  "campus_id": "shmcvc-north",
+  "school": "上海现代化工职业学院·北校区",
+  "points": {
+    "田径场司令台": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "original_map_independently_verified"
+    },
+    "田径场锤炼意志": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "original_map_independently_verified"
+    },
+    "田径场5号点": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "original_map_independently_verified"
+    },
+    "篮球架": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "original_map_independently_verified"
+    },
+    "田径场旗杆处": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "original_map_independently_verified"
+    }
+  },
+  "field_order": [],
+  "notes": "名称来自用户新提供的原版点位截图。任务序号不等于地址名称；左右图钉只是测绘参照。"
+}

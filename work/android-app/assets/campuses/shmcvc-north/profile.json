@@ -1,0 +1,151 @@
+{
+  "campus_id": "shmcvc-north",
+  "school": "上海现代化工职业学院·北校区",
+  "school_name": "上海现代化工职业学院",
+  "campus": "北校区",
+  "package": "run.xbud.android",
+  "version": "2.6.8",
+  "min_km": 2.0,
+  "finish_km": 2.1,
+  "pace_min": 3.5,
+  "pace_max": 10.0,
+  "cadence_min": 50,
+  "cadence_max": 300,
+  "open_hour": null,
+  "close_hour": null,
+  "speed_mps": 3.0,
+  "shake_commands_per_minute": 120,
+  "max_duration_minutes": 30,
+  "required_checkpoints": 5,
+  "seed_wgs84": {
+    "longitude": 121.32209390310797,
+    "latitude": 30.722619099284053
+  },
+  "checkpoints": {
+    "田径场司令台": {
+      "longitude": 121.32207502362898,
+      "latitude": 30.72272697560976
+    },
+    "田径场锤炼意志": {
+      "longitude": 121.32293538719988,
+      "latitude": 30.722864390243902
+    },
+    "田径场5号点": {
+      "longitude": 121.32297499040654,
+      "latitude": 30.722518286585363
+    },
+    "篮球架": {
+      "longitude": 121.32266217286163,
+      "latitude": 30.72196644683516
+    },
+    "田径场旗杆处": {
+      "longitude": 121.32237012928019,
+      "latitude": 30.72350617977528
+    }
+  },
+  "distance_loop": [
+    "loop_north",
+    "loop_east",
+    "loop_south",
+    "loop_west"
+  ],
+  "route_ready": true,
+  "rules_summary": "至少 2 公里 · 配速 3′30″–10′00″/公里 · 步频 50–300 步/分钟",
+  "setup_message": "五个点位已完成坐标复核，路线已配置；实际达标与次数以小步点确认为准。",
+  "evidence": {
+    "rules": "用户于 2026-12-01 明确提供；未提供允许运动时段。",
+    "map": "Five original target screenshots plus five preparation-only geometric calibrations; three samples and independent fourth sample per checkpoint.",
+    "required_checkpoints": "Five distinct names and sequence shown in user screenshots.",
+    "address": "上海市金山区龙胜路1097号",
+    "address_source": "https://www.amap.com/place/B0015293E0",
+    "coordinates_verified": true,
+    "live_run_verified": false,
+    "maximum_independent_error_m": 0.29267701938619384,
+    "track_perimeter_m": 420.97774353988893,
+    "maximum_target_road_gap_m": 9.47563797857595,
+    "survey_controls_are_checkpoints": false
+  },
+  "checkpoint_catalog": {
+    "田径场司令台": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "pending_calibration"
+    },
+    "田径场锤炼意志": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "pending_calibration"
+    },
+    "田径场5号点": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "pending_calibration"
+    },
+    "篮球架": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "pending_calibration"
+    },
+    "田径场旗杆处": {
+      "group": "field",
+      "source": "user_preparation_or_target_screenshot",
+      "coordinate_status": "pending_calibration"
+    }
+  },
+  "checkpoint_aliases": {
+    "田径埸司令台": "田径场司令台",
+    "田径5号点": "田径场5号点",
+    "田径巧锤意志": "田径场锤炼意志"
+  },
+  "checkpoint_label_templates": {
+    "篮球架": {
+      "source": "Visually reviewed basketball-hoop label in user target screenshot, second row only. No ordinal or location inference.",
+      "aspect": 2.888888888888889,
+      "rows": [
+        "0011100000001110000000000000000000111000000000011000000000000000",
+        "0011100000001110000000000000000000111000000000011000000000000000",
+        "0011100000001110000000000000000000111000000000011000000000000000",
+        "1111111111111111111100111110000000111000000011111111111111111111",
+        "1111111111111111111100111110000000111000000011111111111111111111",
+        "1100011000000000000000000110001111111111110000011000111110000011",
+        "1100011000000000000000000110001111111111110000011000111110000011",
+        "1100011000000000000000000110001111111111110000011000111110000011",
+        "0000011000111111111100000110001100111001110000000000111110000011",
+        "0000011000111111111100000110001100111001110000000000111110000011",
+        "0000011000111111111100000110001100111001110000000000111110000011",
+        "0000011000110000000000000110000000111110000011100000000000000000",
+        "0000011000110000000000000110000000111110000011100000000000000000",
+        "0000000000000001100000000110000011111110000011111111111111111111",
+        "0000000000000001100000000110000011111110000011111111111111111111",
+        "0000000000000001100000000110000011111110000011111111111111111111",
+        "0011111111111111100000000110000011111110000000000000111110000000",
+        "0011111111111111100000000110000011111110000000000000111110000000",
+        "0011111111111111100000000110000011111110000000000000111110000000",
+        "0011100111000001100000111111111100111001110000011111000001111100",
+        "0011100111000001100000111111111100111001110000011111000001111100",
+        "1111111111111111111100000000000011111000000011100000000000000011",
+        "1111111111111111111100000000000011111000000011100000000000000011",
+        "1111111111111111111100000000000011111000000011100000000000000011"
+      ]
+    }
+  },
+  "loop_waypoints": {
+    "loop_north": {
+      "longitude": 121.32236924031355,
+      "latitude": 30.72349823244081
+    },
+    "loop_east": {
+      "longitude": 121.32285019595695,
+      "latitude": 30.722780760517516
+    },
+    "loop_south": {
+      "longitude": 121.32266250786942,
+      "latitude": 30.722033750815054
+    },
+    "loop_west": {
+      "longitude": 121.32206075584023,
+      "latitude": 30.722698267562077
+    }
+  },
+  "max_road_snap_m": 12
+}

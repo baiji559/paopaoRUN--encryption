@@ -1,0 +1,621 @@
+{
+  "coordinate_system": "WGS84",
+  "source": "Manual trace of white road centrelines in the locally inspected preparation map",
+  "source_frame": "E:\\AndroidLab\\Xiaobudian\\work\\mumu\\validation\\calibration-20261129-201756\\base.png",
+  "source_pixel_vertices": {
+    "center": [
+      450,
+      853
+    ],
+    "main": [
+      495,
+      830
+    ],
+    "bend": [
+      565,
+      905
+    ],
+    "se1": [
+      619,
+      985
+    ],
+    "se2": [
+      650,
+      1030
+    ],
+    "south": [
+      633,
+      1121
+    ],
+    "southwest": [
+      443,
+      1124
+    ],
+    "swbend": [
+      446,
+      1020
+    ],
+    "swbend2": [
+      465,
+      957
+    ],
+    "swbend3": [
+      468,
+      916
+    ],
+    "n1": [
+      396,
+      684
+    ],
+    "n2": [
+      353,
+      613
+    ],
+    "n3": [
+      307,
+      646
+    ],
+    "n4": [
+      301,
+      660
+    ],
+    "n5": [
+      313,
+      688
+    ],
+    "w1": [
+      234,
+      793
+    ],
+    "w2": [
+      217,
+      763
+    ],
+    "w3": [
+      315,
+      689
+    ],
+    "w4": [
+      132,
+      910
+    ],
+    "w5": [
+      161,
+      949
+    ],
+    "w6": [
+      275,
+      872
+    ],
+    "w7": [
+      332,
+      951
+    ],
+    "w8": [
+      231,
+      1017
+    ],
+    "w9": [
+      206,
+      977
+    ],
+    "w10": [
+      132,
+      1101
+    ],
+    "w11": [
+      128,
+      1121
+    ],
+    "w12": [
+      146,
+      1145
+    ],
+    "cross_e": [
+      690,
+      785
+    ],
+    "east1": [
+      813,
+      703
+    ],
+    "east2": [
+      900,
+      651
+    ],
+    "e_branch": [
+      771,
+      626
+    ],
+    "e_lane": [
+      804,
+      598
+    ],
+    "target_lane": [
+      856,
+      562
+    ],
+    "inner_e": [
+      600,
+      650
+    ],
+    "inner_e2": [
+      656,
+      624
+    ],
+    "inner_e3": [
+      664,
+      633
+    ],
+    "n_e": [
+      508,
+      495
+    ],
+    "n_e2": [
+      566,
+      465
+    ],
+    "n_e3": [
+      592,
+      498
+    ],
+    "n_e4": [
+      646,
+      483
+    ],
+    "e_bend": [
+      710,
+      592
+    ],
+    "e_cross": [
+      756,
+      607
+    ],
+    "north": [
+      683,
+      390
+    ]
+  },
+  "attribution": "本机已核验校区道路和操场点位；仅适用于本校嘉定校区。",
+  "coverage": "Only visible campus roads and the currently visible checkpoint approach; stop for points outside this graph.",
+  "nodes": {
+    "center": {
+      "longitude": 121.17495986363637,
+      "latitude": 31.35811178409091
+    },
+    "main": {
+      "longitude": 121.17521759090909,
+      "latitude": 31.358224170454545
+    },
+    "bend": {
+      "longitude": 121.17561849999998,
+      "latitude": 31.357857693181817
+    },
+    "se1": {
+      "longitude": 121.17592777272723,
+      "latitude": 31.357466784090906
+    },
+    "se2": {
+      "longitude": 121.17610531818177,
+      "latitude": 31.35724689772727
+    },
+    "south": {
+      "longitude": 121.17600795454541,
+      "latitude": 31.35680223863636
+    },
+    "southwest": {
+      "longitude": 121.17491977272728,
+      "latitude": 31.35678757954545
+    },
+    "swbend": {
+      "longitude": 121.17493695454546,
+      "latitude": 31.357295761363634
+    },
+    "swbend2": {
+      "longitude": 121.17504577272727,
+      "latitude": 31.357603602272725
+    },
+    "swbend3": {
+      "longitude": 121.17506295454545,
+      "latitude": 31.357803943181818
+    },
+    "n1": {
+      "longitude": 121.17465059090911,
+      "latitude": 31.358937579545458
+    },
+    "n2": {
+      "longitude": 121.17440431818184,
+      "latitude": 31.35928451136364
+    },
+    "n3": {
+      "longitude": 121.17414086363641,
+      "latitude": 31.35912326136364
+    },
+    "n4": {
+      "longitude": 121.17410650000004,
+      "latitude": 31.35905485227273
+    },
+    "n5": {
+      "longitude": 121.17417522727277,
+      "latitude": 31.358918034090912
+    },
+    "w1": {
+      "longitude": 121.17372277272733,
+      "latitude": 31.35840496590909
+    },
+    "w2": {
+      "longitude": 121.17362540909097,
+      "latitude": 31.358551556818185
+    },
+    "w3": {
+      "longitude": 121.17418668181823,
+      "latitude": 31.358913147727275
+    },
+    "w4": {
+      "longitude": 121.17313859090918,
+      "latitude": 31.357833261363634
+    },
+    "w5": {
+      "longitude": 121.17330468181827,
+      "latitude": 31.357642693181816
+    },
+    "w6": {
+      "longitude": 121.17395759090914,
+      "latitude": 31.35801894318182
+    },
+    "w7": {
+      "longitude": 121.17428404545458,
+      "latitude": 31.357632920454545
+    },
+    "w8": {
+      "longitude": 121.17370559090915,
+      "latitude": 31.357310420454542
+    },
+    "w9": {
+      "longitude": 121.17356240909098,
+      "latitude": 31.357505874999998
+    },
+    "w10": {
+      "longitude": 121.17313859090918,
+      "latitude": 31.356899965909086
+    },
+    "w11": {
+      "longitude": 121.17311568181827,
+      "latitude": 31.35680223863636
+    },
+    "w12": {
+      "longitude": 121.17321877272735,
+      "latitude": 31.356684965909086
+    },
+    "cross_e": {
+      "longitude": 121.17633440909086,
+      "latitude": 31.358444056818183
+    },
+    "east1": {
+      "longitude": 121.17703886363628,
+      "latitude": 31.358844738636368
+    },
+    "east2": {
+      "longitude": 121.17753713636353,
+      "latitude": 31.35909882954546
+    },
+    "e_branch": {
+      "longitude": 121.17679831818174,
+      "latitude": 31.359220988636366
+    },
+    "e_lane": {
+      "longitude": 121.17698731818173,
+      "latitude": 31.359357806818185
+    },
+    "target_lane": {
+      "longitude": 121.17728513636354,
+      "latitude": 31.359533715909095
+    },
+    "inner_e": {
+      "longitude": 121.17581895454542,
+      "latitude": 31.359103715909093
+    },
+    "inner_e2": {
+      "longitude": 121.17613968181814,
+      "latitude": 31.35923076136364
+    },
+    "inner_e3": {
+      "longitude": 121.17618549999996,
+      "latitude": 31.359186784090912
+    },
+    "n_e": {
+      "longitude": 121.17529204545454,
+      "latitude": 31.359861102272735
+    },
+    "n_e2": {
+      "longitude": 121.1756242272727,
+      "latitude": 31.360007693181824
+    },
+    "n_e3": {
+      "longitude": 121.1757731363636,
+      "latitude": 31.359846443181823
+    },
+    "n_e4": {
+      "longitude": 121.17608240909087,
+      "latitude": 31.35991973863637
+    },
+    "e_bend": {
+      "longitude": 121.17644895454539,
+      "latitude": 31.359387125000005
+    },
+    "e_cross": {
+      "longitude": 121.17671240909084,
+      "latitude": 31.35931382954546
+    },
+    "north": {
+      "longitude": 121.17629431818176,
+      "latitude": 31.360374170454552
+    },
+    "checkpoint_操场1": {
+      "longitude": 121.17488614040387,
+      "latitude": 31.359456695385777
+    },
+    "checkpoint_操场5": {
+      "longitude": 121.17490171966496,
+      "latitude": 31.35904960658208
+    },
+    "checkpoint_操场4": {
+      "longitude": 121.17535351823646,
+      "latitude": 31.358488196532534
+    },
+    "checkpoint_西5号点": {
+      "longitude": 121.17637240191152,
+      "latitude": 31.358482875110266
+    },
+    "checkpoint_西3号点": {
+      "longitude": 121.17740374899543,
+      "latitude": 31.359547159564375
+    }
+  },
+  "edges": [
+    [
+      "n2",
+      "n1"
+    ],
+    [
+      "n1",
+      "main"
+    ],
+    [
+      "main",
+      "bend"
+    ],
+    [
+      "bend",
+      "se1"
+    ],
+    [
+      "se1",
+      "se2"
+    ],
+    [
+      "se2",
+      "south"
+    ],
+    [
+      "south",
+      "southwest"
+    ],
+    [
+      "southwest",
+      "swbend"
+    ],
+    [
+      "swbend",
+      "swbend2"
+    ],
+    [
+      "swbend2",
+      "swbend3"
+    ],
+    [
+      "swbend3",
+      "center"
+    ],
+    [
+      "center",
+      "main"
+    ],
+    [
+      "main",
+      "cross_e"
+    ],
+    [
+      "cross_e",
+      "east1"
+    ],
+    [
+      "east1",
+      "east2"
+    ],
+    [
+      "east1",
+      "e_branch"
+    ],
+    [
+      "e_branch",
+      "e_lane"
+    ],
+    [
+      "e_lane",
+      "target_lane"
+    ],
+    [
+      "n2",
+      "n_e"
+    ],
+    [
+      "n_e",
+      "n_e2"
+    ],
+    [
+      "n_e2",
+      "north"
+    ],
+    [
+      "n_e2",
+      "n_e3"
+    ],
+    [
+      "n_e3",
+      "n_e4"
+    ],
+    [
+      "n_e4",
+      "e_bend"
+    ],
+    [
+      "e_bend",
+      "e_cross"
+    ],
+    [
+      "e_cross",
+      "e_branch"
+    ],
+    [
+      "cross_e",
+      "inner_e"
+    ],
+    [
+      "inner_e",
+      "inner_e2"
+    ],
+    [
+      "inner_e2",
+      "e_bend"
+    ],
+    [
+      "inner_e2",
+      "inner_e3"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n5",
+      "w3"
+    ],
+    [
+      "w3",
+      "w2"
+    ],
+    [
+      "w2",
+      "w1"
+    ],
+    [
+      "w1",
+      "w6"
+    ],
+    [
+      "w6",
+      "w7"
+    ],
+    [
+      "w7",
+      "w8"
+    ],
+    [
+      "w8",
+      "w9"
+    ],
+    [
+      "w9",
+      "w5"
+    ],
+    [
+      "w5",
+      "w4"
+    ],
+    [
+      "w4",
+      "w1"
+    ],
+    [
+      "w5",
+      "w6"
+    ],
+    [
+      "w7",
+      "center"
+    ],
+    [
+      "w8",
+      "w10"
+    ],
+    [
+      "w10",
+      "w11"
+    ],
+    [
+      "w11",
+      "w12"
+    ],
+    [
+      "w12",
+      "southwest"
+    ],
+    [
+      "checkpoint_操场1",
+      "n2"
+    ],
+    [
+      "checkpoint_操场1",
+      "n_e"
+    ],
+    [
+      "checkpoint_操场5",
+      "n1"
+    ],
+    [
+      "checkpoint_操场5",
+      "main"
+    ],
+    [
+      "checkpoint_操场4",
+      "main"
+    ],
+    [
+      "checkpoint_操场4",
+      "cross_e"
+    ],
+    [
+      "checkpoint_西5号点",
+      "cross_e"
+    ],
+    [
+      "checkpoint_西5号点",
+      "east1"
+    ],
+    [
+      "checkpoint_西3号点",
+      "e_lane"
+    ],
+    [
+      "checkpoint_西3号点",
+      "target_lane"
+    ],
+    [
+      "checkpoint_操场1",
+      "checkpoint_操场5"
+    ],
+    [
+      "checkpoint_操场5",
+      "checkpoint_操场4"
+    ]
+  ]
+}

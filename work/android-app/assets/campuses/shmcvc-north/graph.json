@@ -1,0 +1,348 @@
+{
+  "campus_id": "shmcvc-north",
+  "coordinate_system": "WGS84",
+  "nodes": {
+    "track_0": {
+      "longitude": 121.32236924031355,
+      "latitude": 30.72349823244081
+    },
+    "track_1": {
+      "longitude": 121.32252080187746,
+      "latitude": 30.723492323349795
+    },
+    "track_2": {
+      "longitude": 121.32265105074889,
+      "latitude": 30.72344910849882
+    },
+    "track_3": {
+      "longitude": 121.3227289670335,
+      "latitude": 30.72337724949357
+    },
+    "track_4": {
+      "longitude": 121.32276451264936,
+      "latitude": 30.723280981630023
+    },
+    "track_5": {
+      "longitude": 121.32278738366838,
+      "latitude": 30.723135625835315
+    },
+    "track_6": {
+      "longitude": 121.32281635352808,
+      "latitude": 30.722967815769785
+    },
+    "track_7": {
+      "longitude": 121.32285019595695,
+      "latitude": 30.722780760517516
+    },
+    "track_8": {
+      "longitude": 121.32288276875832,
+      "latitude": 30.722588369215433
+    },
+    "track_9": {
+      "longitude": 121.32291161396967,
+      "latitude": 30.722395991889968
+    },
+    "track_10": {
+      "longitude": 121.32291342159293,
+      "latitude": 30.72226246485518
+    },
+    "track_11": {
+      "longitude": 121.32286696022804,
+      "latitude": 30.722166504477155
+    },
+    "track_12": {
+      "longitude": 121.3227808191952,
+      "latitude": 30.722086715309068
+    },
+    "track_13": {
+      "longitude": 121.32266250786942,
+      "latitude": 30.722033750815054
+    },
+    "track_14": {
+      "longitude": 121.32252576453425,
+      "latitude": 30.722021445590094
+    },
+    "track_15": {
+      "longitude": 121.32238549413032,
+      "latitude": 30.722048675585995
+    },
+    "track_16": {
+      "longitude": 121.32226149584541,
+      "latitude": 30.722099344134765
+    },
+    "track_17": {
+      "longitude": 121.32217249434159,
+      "latitude": 30.72219047162111
+    },
+    "track_18": {
+      "longitude": 121.32212466975196,
+      "latitude": 30.72231562590026
+    },
+    "track_19": {
+      "longitude": 121.32209208611158,
+      "latitude": 30.72250588091887
+    },
+    "track_20": {
+      "longitude": 121.32206075584023,
+      "latitude": 30.722698267562077
+    },
+    "track_21": {
+      "longitude": 121.32202694050883,
+      "latitude": 30.722890663523028
+    },
+    "track_22": {
+      "longitude": 121.32199180135503,
+      "latitude": 30.723067042016808
+    },
+    "track_23": {
+      "longitude": 121.32198491522183,
+      "latitude": 30.723179224852355
+    },
+    "track_24": {
+      "longitude": 121.3220102752545,
+      "latitude": 30.72327953699814
+    },
+    "track_25": {
+      "longitude": 121.32207535289159,
+      "latitude": 30.72337115492615
+    },
+    "track_26": {
+      "longitude": 121.32216141263201,
+      "latitude": 30.723434921968188
+    },
+    "track_27": {
+      "longitude": 121.32226600193272,
+      "latitude": 30.72347725629243
+    }
+  },
+  "edges": [
+    [
+      "track_0",
+      "track_1"
+    ],
+    [
+      "track_1",
+      "track_2"
+    ],
+    [
+      "track_2",
+      "track_3"
+    ],
+    [
+      "track_3",
+      "track_4"
+    ],
+    [
+      "track_4",
+      "track_5"
+    ],
+    [
+      "track_5",
+      "track_6"
+    ],
+    [
+      "track_6",
+      "track_7"
+    ],
+    [
+      "track_7",
+      "track_8"
+    ],
+    [
+      "track_8",
+      "track_9"
+    ],
+    [
+      "track_9",
+      "track_10"
+    ],
+    [
+      "track_10",
+      "track_11"
+    ],
+    [
+      "track_11",
+      "track_12"
+    ],
+    [
+      "track_12",
+      "track_13"
+    ],
+    [
+      "track_13",
+      "track_14"
+    ],
+    [
+      "track_14",
+      "track_15"
+    ],
+    [
+      "track_15",
+      "track_16"
+    ],
+    [
+      "track_16",
+      "track_17"
+    ],
+    [
+      "track_17",
+      "track_18"
+    ],
+    [
+      "track_18",
+      "track_19"
+    ],
+    [
+      "track_19",
+      "track_20"
+    ],
+    [
+      "track_20",
+      "track_21"
+    ],
+    [
+      "track_21",
+      "track_22"
+    ],
+    [
+      "track_22",
+      "track_23"
+    ],
+    [
+      "track_23",
+      "track_24"
+    ],
+    [
+      "track_24",
+      "track_25"
+    ],
+    [
+      "track_25",
+      "track_26"
+    ],
+    [
+      "track_26",
+      "track_27"
+    ],
+    [
+      "track_27",
+      "track_0"
+    ]
+  ],
+  "source": "Manual reviewed track perimeter in user satellite image, referenced by two GCJ-02 survey pins and independent 50m scale bar. Target coordinates separately verified in original application.",
+  "source_pixel_vertices": [
+    [
+      518,
+      700
+    ],
+    [
+      640,
+      705
+    ],
+    [
+      745,
+      745
+    ],
+    [
+      808,
+      812
+    ],
+    [
+      837,
+      902
+    ],
+    [
+      856,
+      1038
+    ],
+    [
+      880,
+      1195
+    ],
+    [
+      908,
+      1370
+    ],
+    [
+      935,
+      1550
+    ],
+    [
+      959,
+      1730
+    ],
+    [
+      961,
+      1855
+    ],
+    [
+      924,
+      1945
+    ],
+    [
+      855,
+      2020
+    ],
+    [
+      760,
+      2070
+    ],
+    [
+      650,
+      2082
+    ],
+    [
+      537,
+      2057
+    ],
+    [
+      437,
+      2010
+    ],
+    [
+      365,
+      1925
+    ],
+    [
+      326,
+      1808
+    ],
+    [
+      299,
+      1630
+    ],
+    [
+      273,
+      1450
+    ],
+    [
+      245,
+      1270
+    ],
+    [
+      216,
+      1105
+    ],
+    [
+      210,
+      1000
+    ],
+    [
+      230,
+      906
+    ],
+    [
+      282,
+      820
+    ],
+    [
+      351,
+      760
+    ],
+    [
+      435,
+      720
+    ]
+  ],
+  "attribution": "User-supplied satellite image for local route review; no imagery redistributed in runtime."
+}
